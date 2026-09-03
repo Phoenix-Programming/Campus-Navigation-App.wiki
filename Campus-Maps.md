@@ -1,0 +1,1 @@
+The campus maps are stored in a private Google Drive for security reasons. Access is restricted to project collaborators who are working with the raw map data. If you need access to these files you can request access from the Project Coordinator.

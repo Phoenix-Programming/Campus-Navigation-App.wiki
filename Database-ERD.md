@@ -1,0 +1,1 @@
+You can find the Database ERD [here](https://lucid.app/lucidchart/df2c72a5-38db-477a-81d0-da8f77684b1e/edit?viewport_loc=-560%2C341%2C2176%2C1170%2C0_0&invitationId=inv_5bec491d-f184-4cb0-9acc-569a0829d764).
